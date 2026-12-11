@@ -25774,9 +25774,9 @@
         "publication_year": 3026,
         "volume": "",
         "number": "",
-        "pages": "",
+        "pages": "e70513:1\u2013e70513:11",
         "article_number": "e70513",
-        "number_of_pages": -1,
+        "number_of_pages": 11,
         "abstract": "Structured sheet materials such as 3D-printed rod networks, multi-material thin shells, and multi-layer laminates exhibit diverse mechanical behaviors. To avoid the computational burden of native-scale simulations, data-driven homogenization offers a promising alternative. This process involves probing a representative patch of material\u2014a unit cell\u2014with a set of stretching and bending tests subject to periodic boundary conditions. Because macro-scale bending moments are not directly available from native-scale simulations, existing methods exclusively rely on elastic energy data. Unfortunately, using only elastic energy from uniaxial tests is not sufficient for capturing the full moment-curvature relationship, and imposing biaxial curvature states would necessarily break periodicity. We present a moment-based homogenization method that infers curvature coupling using only uniaxial bending tests. Our method computes macro-scale bending moments from native-scale simulations for a wide range of mechanical models. To this end, we translate internal deformations into elastic stresses and then integrate these stresses through the thickness and across the unit-cell patch. We use the resulting homogenized bending moments along with energy data to fit neural bending energy density functions. We demonstrate our method on a diverse set of materials, including multi-material shells, rod networks, and multi-layer sheets. Our results show improved accuracy compared to existing approaches and realistic double-curvature behavior when applied to larger samples.",
         "countries": [
             "CH"
@@ -26208,9 +26208,9 @@
         "publication_year": 3026,
         "volume": "",
         "number": "",
-        "pages": "",
+        "pages": "e70512:1\u2013e70512:15",
         "article_number": "e70512",
-        "number_of_pages": -1,
+        "number_of_pages": 15,
         "abstract": "We present a constructive method for generating field-aligned, volume-filling curves in watertight 3D volumes. Existing approaches rely on slow gradient-based optimization and often struggle to simultaneously achieve good field alignment, regular spacing, and scalability. To overcome this limitation, we adopt a constructive strategy: a set of well-spaced, aligned curves is constructed and then stitched together to form a single closed curve. Our core idea is to represent the intermediate curves as the intersection of two 3D wavefronts orthogonal to the tangent field. The wavefronts are the isosurfaces of two wave fields that can be optimized efficiently. This formulation enables the generation of high-quality volume-filling curves with improved alignment and spacing compared to prior work, while scaling to outputs with more than 10 million vertices. We further demonstrate robustness on 4398 solids from the Thingi10K dataset. Our current method assumes watertight inputs whose smallest geometric feature exceeds twice the target curve spacing.",
         "countries": [
             "FR"
@@ -26357,6 +26357,482 @@
         "abstract": "Quality metrics play a crucial role in the proper use of dimensionality reduction projections for visual analysis of highdimensional data. They quantify the degree of distortion of a projection compared to the high-dimensional data and provide a reliable indication of how confident users can be in the structures they see in the resulting layouts. However, most popular metrics focus on capturing direct relationships between points (e.g., distances or neighborhoods) while neglecting distortions in empty areas of the layout, even though these often compose visually relevant features of a 2D layout. In this paper, we introduce the Gap Index (GI), a quality metric for 2D projections that captures visual distortion by measuring spatial distortion in empty areas of a projection. It does so by decomposing the space into empty triangles, which are then compared to their high-dimensional counterparts to compute the deformation. This per-triangle deformation can be aggregated into a single scalar value or overlaid on a projection to visualize regional distortion patterns. Results show that, contrary to popular quality metrics, the GI is sensitive to small structural deformations that have high visual impact. It is also fast to compute and interpretable.",
         "countries": [
             "NL"
+        ]
+    },
+    "10.1145/3842563": {
+        "doi": "10.1145/3842563",
+        "authors": [
+            {
+                "family": "Sakai",
+                "given": "Hiroyuki",
+                "orcid": "0000-0003-0388-8458",
+                "countries": [
+                    "AT"
+                ]
+            },
+            {
+                "family": "Hasbay",
+                "given": "Saip-Can",
+                "orcid": "0009-0001-8777-023X",
+                "countries": [
+                    "AT"
+                ]
+            },
+            {
+                "family": "Freude",
+                "given": "Christian",
+                "orcid": "0000-0002-4224-4105",
+                "countries": [
+                    "AT"
+                ]
+            },
+            {
+                "family": "Wimmer",
+                "given": "Michael",
+                "orcid": "0000-0002-9370-2663",
+                "countries": [
+                    "AT"
+                ]
+            },
+            {
+                "family": "Hahn",
+                "given": "David",
+                "orcid": "0000-0002-7617-5523",
+                "countries": [
+                    "AT"
+                ]
+            }
+        ],
+        "title": "Metalog Materials",
+        "journal": "ACM Transactions on Graphics",
+        "publication_year": 2026,
+        "volume": "45",
+        "number": "6",
+        "pages": "182:1\u2013182:13",
+        "article_number": "182",
+        "number_of_pages": 13,
+        "abstract": "A central aspect of modern physically based rendering is the practical yet realistic modeling of material appearance, which requires efficient and accurate representations of bidirectional reflectance distribution functions (BRDFs). In this paper, we present a unified material reflectance representation based on metalog distributions. Introducing quantile-based metalog interpolation and metalog mixture models, our representation captures a wide range of complex reflectance behaviors of both analytic models and real-world materials, while remaining interpretable and efficient. Our approach achieves competitive runtime performance and a small memory footprint, while enabling continuous interpolation between fundamentally different reflectance behaviors. Furthermore, our model is fully differentiable with respect to the coefficients defining the distributions, thus easily integrates into existing differentiable rendering pipelines. In summary, metalog materials can effectively represent real-world reflectance data, interpolate between multiple materials within a unified representation, and be acquired from real-world images via differentiable rendering.",
+        "countries": [
+            "AT"
+        ]
+    },
+    "10.1109/tvcg.2026.3729292": {
+        "doi": "10.1109/tvcg.2026.3729292",
+        "authors": [
+            {
+                "family": "Mylordos",
+                "given": "Alexios",
+                "countries": [
+                    "CY"
+                ]
+            },
+            {
+                "family": "Ponton",
+                "given": "Jose Luis",
+                "countries": [
+                    "ES"
+                ]
+            },
+            {
+                "family": "Pelechano",
+                "given": "Nuria",
+                "countries": [
+                    "ES"
+                ]
+            },
+            {
+                "family": "Aristidou",
+                "given": "Andreas",
+                "countries": [
+                    "CY"
+                ]
+            }
+        ],
+        "title": "Cross-Morphology Motion Transfer with Semantic Style Alignment",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics",
+        "publication_year": 3026,
+        "volume": "",
+        "number": "",
+        "pages": "",
+        "article_number": "",
+        "number_of_pages": 14,
+        "abstract": "Transferring animations between characters with diverse skeletal structures is challenging. Traditional retargeting pipelines rely on fixed correspondences, canonical skeletons, or human-centric datasets, which can lead to artifacts when applied across heterogeneous morphologies. We introduce a framework for cross-morphology motion transfer with semantic style alignment that uses morphology-agnostic control signals (e.g., velocity, angular velocity, relative height) to align behaviors across species. Our method supports all-to-all retargeting: motions from any source can be mapped to any trained target while preserving target-specific style. For each target morphology, we train a Vector Quantized VAE and an autoregressive sequence model to construct a compact, morphology-specific codebook that captures stylistic priors. This modular design scales to new morphologies without retraining existing models and allows optional user control (e.g., phase, velocity scaling) for fine-grained alignment. Experiments across bipeds and quadrupeds demonstrate accurate, plausible, and style-faithful motion transfer, establishing a scalable approach to retargeting across arbitrary skeletal topologies.",
+        "countries": [
+            "CY",
+            "ES"
+        ]
+    },
+    "10.1145/3799902.3811124": {
+        "doi": "10.1145/3799902.3811124",
+        "authors": [
+            {
+                "family": "Phung",
+                "given": "Hao",
+                "orcid": "0000-0002-6834-4139",
+                "countries": [
+                    "US"
+                ]
+            },
+            {
+                "family": "Averbuch-Elor",
+                "given": "Hadar",
+                "orcid": "0000-0003-3476-0940",
+                "countries": [
+                    "US"
+                ]
+            }
+        ],
+        "title": "Raster2Seq: Polygon Sequence Generation for Floorplan Reconstruction",
+        "journal": "ACM SIGGRAPH Conference Papers",
+        "publication_year": 2026,
+        "volume": "0",
+        "number": "0",
+        "pages": "59:1\u201359:11",
+        "article_number": "59",
+        "number_of_pages": 11,
+        "abstract": "Reconstructing a structured vector-graphics representation from a rasterized floorplan image is typically an important prerequisite for computational tasks involving floorplans such as automated understanding or CAD workflows. However, existing techniques struggle in faithfully generating the structure and semantics conveyed by complex floorplans that depict large indoor spaces with many rooms and a varying numbers of polygon corners. To this end, we propose Raster2Seq, framing floorplan reconstruction as a sequence-to-sequence task in which floorplan elements—such as rooms, windows, and doors—are represented as labeled polygon sequences that jointly encode geometry and semantics. Our approach introduces an autoregressive decoder that learns to predict the next corner conditioned on image features and previously generated corners using guidance from learnable anchors. These anchors represent spatial coordinates in image space, hence allowing for effectively directing the attention mechanism to focus on informative image regions. By embracing the autoregressive mechanism, our method offers flexibility in the output format, enabling for efficiently handling complex floorplans with numerous rooms and diverse polygon structures. Our method achieves state-of-the-art performance on standard benchmarks such as Structure3D, CubiCasa5K, and Raster2Graph, while also demonstrating strong generalization to more challenging datasets like WAFFLE, which contain diverse room structures and complex geometric variations.",
+        "countries": [
+            "US"
+        ]
+    },
+    "10.1109/tvcg.2026.3653317": {
+        "doi": "10.1109/tvcg.2026.3653317",
+        "authors": [
+            {
+                "family": "Rohmer",
+                "given": "Damien",
+                "countries": [
+                    "FR"
+                ]
+            },
+            {
+                "family": "Salem",
+                "given": "Karim",
+                "countries": [
+                    "US"
+                ]
+            },
+            {
+                "family": "Kalyanasundaram",
+                "given": "Niranjan",
+                "countries": [
+                    "US"
+                ]
+            },
+            {
+                "family": "Zordan",
+                "given": "Victor",
+                "countries": [
+                    "US"
+                ]
+            }
+        ],
+        "title": "Dynamic Skinning: Kinematics-Driven Cartoon Effects for Articulated Characters",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics",
+        "publication_year": 2026,
+        "volume": "32",
+        "number": "3",
+        "pages": "2684\u20132694",
+        "article_number": "",
+        "number_of_pages": 11,
+        "abstract": "We present an extension to traditional rig skinning, like Linear Blend Skinning (LBS), to produce secondary motions that exhibit the appearance of a physical phenomena without need for simulation. At the core of the technique, we call dynamic skinning, is a set of deformers which offset position of individual vertices as a function of position derivatives and time. Examples of such deformers create effects such as oscillation in response to movement and the appearance of wave propagation, among others. Because the technique computes offsets directly and does not solve physics equations, it is extremely fast to compute. It also boasts a highdegree of customizability which supports a desirable artist workflow and fine level of control. Finally, we showcase the technique in a number of scenarios and make comparisons with the state of the art.",
+        "countries": [
+            "FR",
+            "US"
+        ]
+    },
+    "10.1109/tvcg.2026.3743432": {
+        "doi": "10.1109/tvcg.2026.3743432",
+        "authors": [
+            {
+                "family": "Xu",
+                "given": "Hao",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Feng",
+                "given": "Shuai",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Xiong",
+                "given": "Yi",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Zeng",
+                "given": "Qiong",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Li",
+                "given": "Manyi",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "He",
+                "given": "Liang",
+                "countries": [
+                    "US"
+                ]
+            },
+            {
+                "family": "Xu",
+                "given": "Wenpeng",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Zhao",
+                "given": "Haisen",
+                "countries": [
+                    "CN"
+                ]
+            }
+        ],
+        "title": "InFuse: Sequence Planning for In-Situ Printing and Material Injection",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics",
+        "publication_year": 3026,
+        "volume": "",
+        "number": "",
+        "pages": "",
+        "article_number": "",
+        "number_of_pages": 18,
+        "abstract": "Hybrid manufacturing that combines 3D printing with injection molding enables customized parts that integrate printed structures with injected materials, supporting complex geometries, soft or functional regions, and composite components. However, trapped air during material injection can block material flow and cause incomplete filling, making air evacuation a critical constraint. Existing printing-then-injection workflows typically rely on explicitly designed venting channels, which restrict geometric adaptability and increase design complexity. We present InFuse, a computational fabrication framework for insitu printing and material injection on three-axis FDM platforms. Our key observation is that a connected injection cavity can be filled from a valid injection opening as long as air evacuation is preserved; thus, injection is only required at critical switching contours derived from the input geometry. InFuse formulates this process as an air-evacuation-aware sequence planning problem, encoding printing and injection feasibility constraints into a unified dependency graph and computing fabrication-efficient interleaved printing-injection sequences. We evaluate InFuse on diverse examples, including soft robotic components, artistic molds, and functional composite structures. Compared with standalone 3D printing, InFuse reduces fabrication time by up to 70% and produces parts with improved isotropy. These results demonstrate that air-evacuation-aware geometric reasoning enables efficient, vent-free fabrication of complex hybrid parts.",
+        "countries": [
+            "CN",
+            "US"
+        ]
+    },
+    "10.1109/tvcg.2026.3736259": {
+        "doi": "10.1109/tvcg.2026.3736259",
+        "authors": [
+            {
+                "family": "Ren",
+                "given": "Jierui",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Jin",
+                "given": "Haojie",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Pang",
+                "given": "Bo",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Chen",
+                "given": "Yisong",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Wang",
+                "given": "Guoping",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Li",
+                "given": "Sheng",
+                "countries": [
+                    "CN"
+                ]
+            }
+        ],
+        "title": "Neural Cone Radiosity for Interactive Global Illumination with Glossy Materials",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics",
+        "publication_year": 3026,
+        "volume": "",
+        "number": "",
+        "pages": "",
+        "article_number": "",
+        "number_of_pages": 15,
+        "abstract": "Modeling of high-frequency outgoing radiance distributions has long been a key challenge in rendering, particularly for glossy materials. Such distributions concentrate radiative energy within a narrow lobe and are highly sensitive to changes in view direction. However, existing neural radiosity methods, which primarily rely on positional feature encoding, exhibit notable limitations in capturing these high-frequency, strongly view-dependent radiance distributions. To address this, we propose a highly-efficient approach by reflectance-aware ray cone encoding based on the neural radiosity framework, named neural cone radiosity. The core idea is to employ a pre-filtered multi-resolution hash grid to accurately approximate the glossy BSDF lobe, embedding view-dependent reflectance characteristics directly into the encoding process through continuous spatial aggregation. Our design not only significantly improves the network's ability to model high-frequency reflection distributions but also effectively handles surfaces with a wide range of glossiness levels, from highly glossy to low-gloss finishes. Meanwhile, our method reduces the network's burden in fitting complex radiance distributions, allowing the overall architecture to remain compact and efficient. Comprehensive experimental results demonstrate that our method consistently produces high-quality, visually clean renderings in real time under various glossiness conditions, and delivers superior fidelity and realism compared to baseline approaches.",
+        "countries": [
+            "CN"
+        ]
+    },
+    "10.1111/cgf.70519": {
+        "doi": "10.1111/cgf.70519",
+        "authors": [
+            {
+                "family": "Djuren",
+                "given": "Tobias",
+                "orcid": "0009-0003-7043-9983",
+                "countries": [
+                    "DE"
+                ]
+            },
+            {
+                "family": "Worchel",
+                "given": "Markus",
+                "orcid": "0000-0002-3469-6750",
+                "countries": [
+                    "DE"
+                ]
+            },
+            {
+                "family": "Finnendahl",
+                "given": "Ugo",
+                "orcid": "0000-0002-7098-1524",
+                "countries": [
+                    "DE"
+                ]
+            },
+            {
+                "family": "Alexa",
+                "given": "Marc",
+                "orcid": "0000-0002-9854-8466",
+                "countries": [
+                    "DE"
+                ]
+            }
+        ],
+        "title": "As\u2010Rigid\u2010As\u2010Possible Regularization for Implicit Surfaces",
+        "journal": "Computer Graphics Forum",
+        "publication_year": 3026,
+        "volume": "",
+        "number": "",
+        "pages": "",
+        "article_number": "",
+        "number_of_pages": -1,
+        "abstract": "Implicit surface representations have regained popularity because of their use in machine learning. A common component in optimization is regularization, penalizing the deviation of the surface from its original shape. The popular as-rigid-as-possible (Arap) energy strikes a good compromise between realistic deformation behavior and efficient computation, at least for piecewise linear meshes. We develop an approach for computing the Arap energy of a deformation function based on point sampling of the surface. The implicit representation is exploited to provide differentials in each sample. The evaluation is efficient and exact in each sample (up to numerical precision). We demonstrate the general applicability of the method to neural shape processing in several applications and contrast its properties with alternatives from the literature.",
+        "countries": [
+            "DE"
+        ]
+    },
+    "10.1109/tvcg.2026.3689361": {
+        "doi": "10.1109/tvcg.2026.3689361",
+        "authors": [
+            {
+                "family": "Tang",
+                "given": "Junxiu",
+                "countries": [
+                    "US"
+                ]
+            },
+            {
+                "family": "Yao",
+                "given": "Lijie",
+                "countries": [
+                    "CN"
+                ]
+            },
+            {
+                "family": "Ying",
+                "given": "Lu",
+                "countries": [
+                    "SG"
+                ]
+            },
+            {
+                "family": "Vuillemot",
+                "given": "Romain",
+                "countries": [
+                    "FR"
+                ]
+            },
+            {
+                "family": "Isenberg",
+                "given": "Petra",
+                "countries": [
+                    "FR"
+                ]
+            }
+        ],
+        "title": "Diving Deep Into Time: Temporal Arrangements for Embedded Visualization in Swimming Videos",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics",
+        "publication_year": 2026,
+        "volume": "32",
+        "number": "7",
+        "pages": "6825\u20136841",
+        "article_number": "",
+        "number_of_pages": 17,
+        "abstract": "We introduce a temporal arrangement framework for embedding visualizations in sports videos with a focus on swimming. Our work is inspired by strategies used in current TV broadcasts, where visualizations are selectively displayed to provide meaningful and engaging information to audiences. We began with a systematic review of TV broadcast practices, through which we identified recurring temporal combinations of visualizations and competition statuses, which we define as patterns of temporal arrangement for embedded visualizations. To move beyond the constraints of existing broadcast practices, we then conducted a formative study with a general population. Based on this broader perspective, we designed a configuration framework that allows us to formally specify when and for how long, related to swimming context metadata, visualizations appear in a video. We instantiate the framework in a technology probe, SwimChrono, for applications with real-world swimming context videos. Through audience-customized configurations, SwimChrono supports novel arrangements beyond those used in existing professional settings, is adaptable to various swimming contexts, including different lengths and swimming styles, and key events. Furthermore, we conduct user studies and contribute use cases to illustrate how our framework can be well applied for diverse needs.",
+        "countries": [
+            "US",
+            "CN",
+            "SG",
+            "FR"
+        ]
+    },
+    "10.1145/3799902.3811203": {
+        "doi": "10.1145/3799902.3811203",
+        "authors": [
+            {
+                "family": "Djuren",
+                "given": "Tobias",
+                "orcid": "0009-0003-7043-9983",
+                "countries": [
+                    "DE"
+                ]
+            },
+            {
+                "family": "Finnendahl",
+                "given": "Ugo",
+                "orcid": "0000-0002-7098-1524",
+                "countries": [
+                    "DE"
+                ]
+            },
+            {
+                "family": "Worchel",
+                "given": "Markus",
+                "orcid": "0000-0002-3469-6750",
+                "countries": [
+                    "DE"
+                ]
+            },
+            {
+                "family": "Meyer",
+                "given": "Hendrik",
+                "orcid": "0009-0002-4803-750X",
+                "countries": [
+                    "DE"
+                ]
+            },
+            {
+                "family": "Alexa",
+                "given": "Marc",
+                "orcid": "0000-0002-9854-8466",
+                "countries": [
+                    "DE"
+                ]
+            }
+        ],
+        "title": "Differentiable Voxelization of Surface Representations",
+        "journal": "ACM SIGGRAPH Conference Papers",
+        "publication_year": 2026,
+        "volume": "0",
+        "number": "0",
+        "pages": "22:1\u201322:12",
+        "article_number": "22",
+        "number_of_pages": 12,
+        "abstract": "Different shape representations facilitate different computations. Surface representations, in particular meshes, are often used for modeling, whereas volume representations are useful for spatial queries such as intersection or containment. Optimizing a surface representation based on a volumetric properties by gradient descent requires the derivatives of the volume relative to its bounding surface. We derive this gradient for winding numbers and show that it can be efficiently computed for volumetric values sampled on a regular grid (voxel representation) and surface parameters based on vertex sets (triangle meshes). This enables an efficient solution for a variety of optimization problems. We demonstrate the practical use of this approach at the examples of deforming meshes to resolve intersections, being manufacturable by cutting with a bandsaw from three directions, and creating shapes that are close to tiling 3D space.",
+        "countries": [
+            "DE"
         ]
     }
 }

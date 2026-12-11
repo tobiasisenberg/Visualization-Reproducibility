@@ -1,5 +1,105 @@
 [
     {
+        "is_vis": false,
+        "title": "Metalog Materials",
+        "doi": "10.1145/3842563",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-github-com-cg-tuwien-metalog-materials",
+        "journal": "ACM Transactions on Graphics (TOG)",
+        "repo_url": "https://github.com/cg-tuwien/metalog-materials",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:022755d93bd3ccc9ee4928189651a376a2d1b9a4;origin=https://github.com/cg-tuwien/metalog-materials",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-github-com-cg-tuwien-metalog-materials/representative.png",
+        "authors": "Hiroyuki Sakai, Saip-Can Hasbay, Christian Freude, Michael Wimmer, David Hahn"
+    },
+    {
+        "is_vis": false,
+        "title": "Cross-Morphology Motion Transfer with Semantic Style Alignment",
+        "doi": "10.1109/tvcg.2026.3729292",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-github-com-amylor02-crossmorphologytransfer",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics (TVCG)",
+        "repo_url": "https://github.com/amylor02/CrossMorphologyTransfer",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:255ac26081bb7ad691e8d2183dd7a66bcf1564a9;origin=https://github.com/amylor02/CrossMorphologyTransfer",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-github-com-amylor02-crossmorphologytransfer/representative.png",
+        "authors": "Alexios Mylordos, Jose Luis Ponton, Nuria Pelechano, Andreas Aristidou"
+    },
+    {
+        "is_vis": false,
+        "title": "Raster2Seq: Polygon Sequence Generation for Floorplan Reconstruction",
+        "doi": "10.1145/3799902.3811124",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-github-com-cornell-vailab-raster2seq-git",
+        "journal": "ACM SIGGRAPH Conference Proceedings (conference papers track)",
+        "repo_url": "https://github.com/Cornell-VAILab/Raster2Seq.git",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:150c3372eb3174e8c5b4b91e1ab1ef5b50867a76;origin=https://github.com/Cornell-VAILab/Raster2Seq.git",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-github-com-cornell-vailab-raster2seq-git/representative.png",
+        "authors": "Hao Phung, Hadar Averbuch-Elor"
+    },
+    {
+        "is_vis": false,
+        "title": "Dynamic Skinning: Kinematics-Driven Cartoon Effects for Articulated Characters",
+        "doi": "10.1109/tvcg.2026.3653317",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-github-com-drohmer-dynamic-skinning",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics (TVCG)",
+        "repo_url": "https://github.com/drohmer/dynamic_skinning",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:e879bbbf8c5b568b544a2642116d29c692eca232;origin=https://github.com/drohmer/dynamic_skinning",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-github-com-drohmer-dynamic-skinning/representative.png",
+        "authors": "Damien Rohmer, Karim Salem, Niranjan Kalyanasundaram, Victor Zordan"
+    },
+    {
+        "is_vis": false,
+        "title": "InFuse: Sequence Planning for In-Situ Printing and Material Injection",
+        "doi": "10.1109/tvcg.2026.3743432",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-github-com-haoxu99-infuse-git",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics (TVCG)",
+        "repo_url": "https://github.com/haoxu99/InFuse.git",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:8823f2b8f28f77d5f42fbab19a9a905516c37554;origin=https://github.com/haoxu99/InFuse.git",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-github-com-haoxu99-infuse-git/representative.png",
+        "authors": "Hao Xu, Shuai Feng, Yi Xiong, Qiong Zeng, Manyi Li, Liang He, Wenpeng Xu, Haisen Zhao"
+    },
+    {
+        "is_vis": false,
+        "title": "Neural Cone Radiosity for Interactive Global Illumination with Glossy Materials",
+        "doi": "10.1109/tvcg.2026.3736259",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-github-com-jerry18231174-neural-cone",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics (TVCG)",
+        "repo_url": "https://github.com/Jerry18231174/neural-cone",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:8fa5a52373096feaf39c3c20c086eb13051b64ed;origin=https://github.com/Jerry18231174/neural-cone",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-github-com-jerry18231174-neural-cone/representative.png",
+        "authors": "Jierui Ren, Haojie Jin, Bo Pang, Yisong Chen, Guoping Wang, Sheng Li"
+    },
+    {
+        "is_vis": false,
+        "title": "As-Rigid-As-Possible Regularization for Implicit Surfaces",
+        "doi": "10.1111/cgf.70519",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-gitlab-com-tobidju-arap-regularization-for-implicit-surfaces",
+        "journal": "Wiley Computer Graphics Forum (CGF)",
+        "repo_url": "https://gitlab.com/tobidju/arap-regularization-for-implicit-surfaces",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:0a88fc5a8abdeafe2a954d7c93bf1e4d57324fc8;origin=https://gitlab.com/tobidju/arap-regularization-for-implicit-surfaces",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-gitlab-com-tobidju-arap-regularization-for-implicit-surfaces/representative.png",
+        "authors": "Tobias Djuren, Markus Worchel, Ugo Finnendahl, Marc Alexa"
+    },
+    {
+        "is_vis": true,
+        "title": "Diving Deep Into Time: Temporal Arrangements for Embedded Visualization in Swimming Videos",
+        "doi": "10.1109/tvcg.2026.3689361",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-github-com-ahugh19-swimchrono",
+        "journal": "IEEE Transactions on Visualization and Computer Graphics (TVCG)",
+        "repo_url": "https://github.com/ahugh19/SwimChrono",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:304b1d7307f0bc2448775102a8f5a0c0cb4a84eb;origin=https://github.com/ahugh19/SwimChrono",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-github-com-ahugh19-swimchrono/representative.png",
+        "authors": "Junxiu Tang, Lijie Yao, Lu Ying, Romain Vuillemot, Petra Isenberg",
+        "type": "journal pres. @ IEEE VIS"
+    },
+    {
+        "is_vis": false,
+        "title": "Differentiable Voxelization of Surface Representations",
+        "doi": "10.1145/3799902.3811203",
+        "grsi_url": "https://www.replicabilitystamp.org/index.html#https-github-com-mworchel-differentiable-voxelization",
+        "journal": "ACM SIGGRAPH Conference Proceedings (conference papers track)",
+        "repo_url": "https://github.com/mworchel/differentiable-voxelization",
+        "repo_archive_url": "https://archive.softwareheritage.org/swh:1:snp:dd42d913a75af4844763c5efbd5a483da8a9c301;origin=https://github.com/mworchel/differentiable-voxelization",
+        "image_url": "https://www.replicabilitystamp.org/archive/https-github-com-mworchel-differentiable-voxelization/representative.png",
+        "authors": "Tobias Djuren, Ugo Finnendahl, Markus Worchel, Marc Alexa"
+    },
+    {
         "is_vis": true,
         "title": "Measuring Distortion in the Empty Regions of Dimensionality Reduction Scatterplots with the Gap Index",
         "doi": "10.vis2026/1746",

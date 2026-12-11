@@ -50,3 +50,5 @@ conf. year,journal,journal year,journal vol,title,doi,doi link
 2025,C&G,2025,133,DeepSES: Learning solvent-excluded surfaces via neural signed distance fields,10.1016/j.cag.2025.104392,https://doi.org/10.1016/j.cag.2025.104392
 2025,C&G,2025,133,Flattening-based visualization of supine breast MRI,10.1016/j.cag.2025.104395,https://doi.org/10.1016/j.cag.2025.104395
 2026,C&G,2026,139,MIA: A visual analytics system for multimodal spectral imaging data,10.1016/j.cag.2026.104727,https://doi.org/10.1016/j.cag.2026.104727
+2026,C&G,2026,139,ConGAT: Context-aware graph attention network for 3D region of interest discovery in multiplexed microscopy images,10.1016/j.cag.2026.104728,https://doi.org/10.1016/j.cag.2026.104728
+2026,C&G,2026,140,Accurate triangle meshes of biological membranes through ridge surface reconstruction,10.1016/j.cag.2026.104709,https://doi.org/10.1016/j.cag.2026.104709
